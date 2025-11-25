@@ -1,0 +1,41 @@
+<div class="caixa-container">
+  <h2>Bem-vindo ao Caixa Eletrônico</h2>
+
+  <div class="saldo-section">
+    <p class="saldo">Saldo atual: <strong>R$ {{ saldo }}</strong></p>
+  </div>
+
+  <div class="menu-section">
+    <p>Escolha uma opção:</p>
+    <div class="botoes-opcoes">
+      <button (click)="opcaoSelecionada = 1">1 - Depositar</button>
+      <button (click)="opcaoSelecionada = 2">2 - Sacar</button>
+    </div>
+  </div>
+
+  <div class="operacoes-section" *ngIf="opcaoSelecionada > 0">
+    <p *ngIf="opcaoSelecionada == 1">Digite o valor a depositar:</p>
+    <p *ngIf="opcaoSelecionada == 2">Digite o valor para saque:</p>
+    
+    <input type="number" #valorInput placeholder="Digite o valor" min="0" step="1">
+    <br><br>
+    
+    <button *ngIf="opcaoSelecionada == 1" (click)="depositar(valorInput.valueAsNumber)">Confirmar Depósito</button>
+    <button *ngIf="opcaoSelecionada == 2" (click)="sacar(valorInput.valueAsNumber)">Confirmar Saque</button>
+    <button (click)="opcaoSelecionada = 0; limparMensagem()">Voltar</button>
+  </div>
+
+  <div class="mensagem-section" *ngIf="mensagem">
+    <p [class.erro]="restante > 0">{{ mensagem }}</p>
+    <button (click)="limparMensagem()">OK</button>
+  </div>
+
+  <div class="notas-section" *ngIf="notasCalculadas.length > 0">
+    <h3>Notas entregues:</h3>
+    <div class="notas-lista">
+      <div class="nota-item" *ngFor="let nota of notasCalculadas">
+        <span>{{ nota.quantidade }} nota(s) de R$ {{ nota.valor }}</span>
+      </div>
+    </div>
+  </div>
+</div>

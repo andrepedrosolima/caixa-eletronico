@@ -1,0 +1,143 @@
+.caixa-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.saldo-section {
+  background-color: #f0f0f0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.saldo {
+  font-size: 18px;
+  margin: 0;
+}
+
+.saldo strong {
+  color: #2e7d32;
+  font-size: 24px;
+}
+
+.menu-section {
+  background-color: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.menu-section p {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+.botoes-opcoes {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.operacoes-section {
+  background-color: #fff3e0;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.operacoes-section p {
+  margin-top: 0;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  margin: 5px 0;
+  width: 200px;
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+button {
+  margin-right: 10px;
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:active {
+  background-color: #3d8b40;
+}
+
+.mensagem-section {
+  background-color: #e8f5e9;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.mensagem-section p {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.mensagem-section p.erro {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.notas-section {
+  background-color: #f1f8e9;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #4CAF50;
+  margin-top: 20px;
+}
+
+.notas-section h3 {
+  margin-top: 0;
+  color: #2e7d32;
+  text-align: center;
+}
+
+.notas-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nota-item {
+  background-color: white;
+  padding: 12px;
+  border-radius: 6px;
+  border: 2px solid #4CAF50;
+  text-align: center;
+  font-size: 16px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
